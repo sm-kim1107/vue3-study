@@ -14,6 +14,7 @@
   <Btn1><span style="color: white;">Slot Text</span></Btn1>
   <inherite  @click="log" class="heropy" style="color : blue;">상속상속</inherite>
   <compo></compo>
+  <compo></compo>
 </template>
 
 
